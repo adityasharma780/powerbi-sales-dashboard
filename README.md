@@ -57,5 +57,18 @@ This project is an interactive Power BI dashboard built using the Sample Superst
 * Sales_Dashboard.pbix
 * Sample-Superstore.xlsx
 * README.md
-* Images/
+
+## Dashboard Screenshots
+
+### Executive Overview
+
+![Executive Overview](executive-overview.png)
+
+### Sales Analysis
+
+![Sales Analysis](sales-analysis.png)
+
+### Customer Analysis
+
+![Customer Analysis](customer-analysis.png)
 
